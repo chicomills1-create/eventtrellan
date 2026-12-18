@@ -12,7 +12,7 @@
 - Not a ticketing service: it sells no tickets and collects no ticket money.
 - At launch, EventTrellan prepares invitation and reminder materials; the organizer sends them through their own channels.
 
-## Pricing (per event, test pricing)
+## Pricing (per event)
 - Essentials — $29 per event: publication of one approved event microsite, one invitation set, basic reminder plan.
 - Launch — $79 per event: Essentials plus social promotion copy pack, multiple microsite themes, an additional reminder touch.
 - Signature — $149 per event: Launch plus expanded audience messaging and a custom run-of-show template.
